@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small ui tweaks */
+html, body, #__next { height: 100%; }
+body { background: #0f172a; } /* dark background for device chrome */
